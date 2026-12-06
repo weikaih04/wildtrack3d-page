@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>WildTrack3D: Metric 3D Tracking in the Wild</title>
-  <meta name="description" content="WildTrack3D: one unified model for promptable 3D object tracking in videos and 3D object detection in images, across RGB and RGB-D.">
+  <meta name="description" content="WildTrack3D: Metric 3D Tracking in the Wild — one unified model for metric 3D object tracking in videos and 3D detection in images, across RGB and RGB-D.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -34,7 +34,7 @@
     <h1>WildTrack3D</h1>
     <p class="subtitle">Metric 3D Tracking in the Wild</p>
     <p class="authors">
-      <a href="https://weikaih04.github.io/" target="_blank" rel="noopener">Weikai Huang</a><sup>1</sup>, <a href="https://jieyuz2.github.io/" target="_blank" rel="noopener">Jieyu Zhang</a><sup>1</sup>, Sijun Li<sup>1</sup>, <a href="https://wenbowen123.github.io/" target="_blank" rel="noopener">Bowen Wen</a><sup>2</sup>, Baicheng Wu<sup>1</sup>, <a href="https://gehaozhang6.github.io/" target="_blank" rel="noopener">Gehao Zhang</a><sup>1</sup>, <a href="https://www.cs.cornell.edu/~bharathh/" target="_blank" rel="noopener">Bharath Hariharan</a><sup>3</sup>, <a href="https://jason718.github.io/" target="_blank" rel="noopener">Zhongzheng Ren</a><sup>4,5</sup>, <a href="https://ranjaykrishna.com/" target="_blank" rel="noopener">Ranjay Krishna</a><sup>1</sup>
+      <a href="https://weikaih04.github.io/" target="_blank" rel="noopener">Weikai Huang</a><sup>1</sup>, <a href="https://jieyuz2.github.io/" target="_blank" rel="noopener">Jieyu Zhang</a><sup>1</sup>, <a href="https://openreview.net/profile?id=~Sijun_Li2" target="_blank" rel="noopener">Sijun Li</a><sup>1</sup>, <a href="https://wenbowen123.github.io/" target="_blank" rel="noopener">Bowen Wen</a><sup>2</sup>, <a href="https://openreview.net/profile?id=~Baicheng_Wu1" target="_blank" rel="noopener">Baicheng Wu</a><sup>1</sup>, <a href="https://gehaozhang6.github.io/" target="_blank" rel="noopener">Gehao Zhang</a><sup>1</sup>, <a href="https://www.cs.cornell.edu/~bharathh/" target="_blank" rel="noopener">Bharath Hariharan</a><sup>3</sup>, <a href="https://jason718.github.io/" target="_blank" rel="noopener">Zhongzheng Ren</a><sup>4,5</sup>, <a href="https://ranjaykrishna.com/" target="_blank" rel="noopener">Ranjay Krishna</a><sup>1</sup>
     </p>
     <div class="inst-logos" aria-label="Affiliations">
       <div class="inst-item">
@@ -160,16 +160,15 @@
     </div>
 
     <div class="video-tabs" data-video-group="compare">
-      <button class="tab-btn active" data-src="assets/failures/fail_cubercnn.mp4" data-desc="Objectron (unseen) · WildTrack3D (IoU 0.73) vs Cube R-CNN (0.00) — Cube R-CNN blows up 2.5× too large &amp; floats 1.0 m behind in 3D point cloud">Cube R-CNN · Camera</button>
-      <button class="tab-btn" data-src="assets/failures/fail_far3d_street.mp4" data-desc="Argoverse 2 (unseen) · WildTrack3D (1 cam, IoU 0.58) vs Far3D (7 cams, IoU 0.00) — Far3D jumps 19.7 m down the street in 3D">Far3D · Street Car</button>
-      <button class="tab-btn" data-src="assets/failures/fail_cutr_couch.mp4" data-desc="EmbodiedScan (indoor · 48 frames) · WildTrack3D (IoU 0.62) vs CuTR (0.10) — CuTR drifts 1.4 m outside the sofa in 3D">CuTR · Couch</button>
-      <button class="tab-btn" data-src="assets/failures/fail_cubercnn_table.mp4" data-desc="ARKitScenes (unseen) · WildTrack3D (IoU 0.63) vs Cube R-CNN (0.05) — Cube R-CNN collapses the table to 0.7× scale &amp; shifts off">Cube R-CNN · Table</button>
-      <button class="tab-btn" data-src="assets/failures/fail_cutr_ca1m.mp4" data-desc="CA-1M (indoor) · WildTrack3D (IoU 0.71) vs CuTR (0.12) — CuTR skews and shifts the box off the desk in 3D">CuTR · Desk</button>
-      <button class="tab-btn" data-src="assets/failures/fail_qd3dt_trailer.mp4" data-desc="nuScenes (driving) · WildTrack3D (IoU 0.60) vs QD-3DT (0.02) — QD-3DT jumps 2.7 m away from the truck at the intersection">QD-3DT · Trailer</button>
-      <button class="tab-btn" data-src="assets/failures/fail_far3d_car2.mp4" data-desc="Argoverse 2 (unseen) · WildTrack3D (1 cam) vs Far3D (7 cams, IoU 0.00) — Far3D jumps 6.0 m onto the wrong car behind">Far3D · Downtown</button>
-      <button class="tab-btn" data-src="assets/failures/fail_qd3dt_car.mp4" data-desc="nuScenes (driving) · WildTrack3D vs QD-3DT (IoU 0.00) — QD-3DT shifts 1.7 m ahead into the crosswalk">QD-3DT · Crosswalk</button>
-      <button class="tab-btn" data-src="assets/failures/fail_cutr.mp4" data-desc="EmbodiedScan (indoor) · WildTrack3D (IoU 0.61) vs CuTR (0.19) — CuTR shrinks and skews the blue recycling bin">CuTR · Bin</button>
-      <button class="tab-btn" data-src="assets/failures/fail_qd3dt.mp4" data-desc="nuScenes (night) · WildTrack3D vs QD-3DT (IoU 0.00) — QD-3DT jumps 11.0 m further down the night road">QD-3DT · Night</button>
+      <button class="tab-btn active" data-src="assets/failures/fail_cubercnn.mp4" data-desc="Objectron (unseen) · WildTrack3D (mean 3D IoU 0.70, min 0.60) vs Cube R-CNN (0.00) — Cube R-CNN blows up 2.5× too large or loses the camera">Cube R-CNN · Camera</button>
+      <button class="tab-btn" data-src="assets/failures/fail_cubercnn_cup.mp4" data-desc="Objectron (unseen) · WildTrack3D (mean 3D IoU 0.69, min 0.59) vs Cube R-CNN (0.00) — Cube R-CNN predicts a 2.5× oversized box around the mug">Cube R-CNN · Mug</button>
+      <button class="tab-btn" data-src="assets/failures/fail_far3d_street.mp4" data-desc="Argoverse 2 (unseen) · WildTrack3D (1 cam, mean IoU 0.68, peak 0.82) vs Far3D (7 cams, 0.00) — Far3D collapses and jumps 13 m onto the sidewalk">Far3D · Intersection SUV</button>
+      <button class="tab-btn" data-src="assets/failures/fail_qd3dt_front.mp4" data-desc="nuScenes (driving) · WildTrack3D (mean 3D IoU 0.69, peak 0.76) vs QD-3DT (0.00) — QD-3DT shifts 6.2 m too close into the empty lane">QD-3DT · City Sedan</button>
+      <button class="tab-btn" data-src="assets/failures/fail_cutr_chair.mp4" data-desc="EmbodiedScan (indoor) · WildTrack3D (mean 3D IoU 0.72, peak 0.82) vs CuTR (0.04) — CuTR collapses the office chair to a thin vertical strip">CuTR · Office Chair</button>
+      <button class="tab-btn" data-src="assets/failures/fail_cutr_couch.mp4" data-desc="EmbodiedScan (indoor) · WildTrack3D (mean 3D IoU 0.64, min 0.58) vs CuTR (0.04) — CuTR loses the sofa or drifts nearly 1 m off">CuTR · Sofa</button>
+      <button class="tab-btn" data-src="assets/failures/fail_cutr_ca1m.mp4" data-desc="CA-1M (indoor) · WildTrack3D (mean 3D IoU 0.56, peak 0.72) vs CuTR (0.00) — CuTR throws the table box 1.6 m out into the hallway">CuTR · Dining Table</button>
+      <button class="tab-btn" data-src="assets/failures/fail_qd3dt_car.mp4" data-desc="nuScenes (driving) · WildTrack3D (mean 3D IoU 0.67, min 0.51) vs QD-3DT (0.00) — QD-3DT drifts 3.9 m behind the parked car">QD-3DT · Parking Car</button>
+      <button class="tab-btn" data-src="assets/failures/fail_cubercnn_chair.mp4" data-desc="ARKitScenes (unseen) · WildTrack3D (mean 3D IoU 0.59, min 0.50) vs Cube R-CNN (0.01) — Cube R-CNN shrinks and offsets the dining chair">Cube R-CNN · Chair</button>
     </div>
 
     <div class="video-stage">
@@ -178,7 +177,7 @@
       </video>
     </div>
     <div class="video-meta" style="margin-bottom: 32px;">
-      <span id="desc-compare">Objectron (unseen) · WildTrack3D (mean 3D IoU 0.67) vs Cube R-CNN (0.04) — Cube R-CNN loses the camera or blows up 2.5× too large in 3D</span>
+      <span id="desc-compare">Objectron (unseen) · WildTrack3D (mean 3D IoU 0.70, min 0.60) vs Cube R-CNN (0.00) — Cube R-CNN blows up 2.5× too large or loses the camera</span>
       <code>Input Video | Baseline (Red) | WildTrack3D (Green)</code>
     </div>
 
@@ -549,10 +548,10 @@
 
     <div class="video-tabs" data-video-group="robot">
       <button class="tab-btn active" data-src="assets/videos/v3d/real_robot_block6.mp4" data-desc="Real Robot Deployment at UW · Put the Number 6 Block into the Box (RGB only · 30 fps, 410/410 frames) — tracks the wooden &quot;6&quot; block (red) carried by the gripper and dropped cleanly inside the clear container (blue) in 3D">★ Real Robot · Block 6 (Real Deployment at UW)</button>
-      <button class="tab-btn" data-src="assets/videos/v3d/libero_10_moka_pot.mp4" data-desc="LIBERO-10 · Turn on Stove &amp; Place Moka Pot — RGB-only 2D masks &amp; metric 3D boxes in the model's own point cloud">LIBERO 3D · Moka Pot</button>
+      <button class="tab-btn" data-src="assets/videos/v3d/libero_10_moka_pot.mp4" data-desc="LIBERO-10 · Turn on Stove &amp; Place Moka Pot — RGB-only metric 3D boxes &amp; 3D trajectories on video and in the model's predicted point cloud">LIBERO 3D · Moka Pot</button>
       <button class="tab-btn" data-src="assets/videos/v3d/libero_goal_bowl_stove.mp4" data-desc="LIBERO-Goal · Put Bowl on Stove — red 3D box lifted in 3D space onto the stove">LIBERO 3D · Bowl on Stove</button>
       <button class="tab-btn" data-src="assets/videos/v3d/libero_spatial_bowl_plate.mp4" data-desc="LIBERO-Spatial · Place Black Bowl on Plate — 3D box tracking through pick-and-place">LIBERO 3D · Bowl to Plate</button>
-      <button class="tab-btn" data-src="assets/videos/v3d/robotwin_place_can_basket.mp4" data-desc="RoboTwin 2.0 · Place Can in Basket — RGB-only 2D masks &amp; metric 3D boxes in the model's own point cloud">RoboTwin 3D · Place Can</button>
+      <button class="tab-btn" data-src="assets/videos/v3d/robotwin_place_can_basket.mp4" data-desc="RoboTwin 2.0 · Place Can in Basket — RGB-only metric 3D boxes &amp; 3D trajectories on video and in the model's predicted point cloud">RoboTwin 3D · Place Can</button>
       <button class="tab-btn" data-src="assets/videos/v3d/robotwin_stack_bowls.mp4" data-desc="RoboTwin 2.0 · Stack Two Bowls — two bowls tracked in 3D as the arm stacks one into the other">RoboTwin 3D · Stack Bowls</button>
       <button class="tab-btn" data-src="assets/videos/v3d/robotwin_click_bell.mp4" data-desc="RoboTwin 2.0 · Click Bell — RGB-only 2D+3D point cloud tracking">RoboTwin 3D · Click Bell</button>
       <button class="tab-btn" data-src="assets/videos/v3d/droid_robot_01.mp4" data-desc="DROID Real Robot · 5 tabletop objects tracked in RGB-only 3D point cloud">DROID 3D · Manipulation I</button>
