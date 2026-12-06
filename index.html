@@ -160,10 +160,16 @@
     </div>
 
     <div class="video-tabs" data-video-group="compare">
-      <button class="tab-btn active" data-src="assets/failures/fail_cubercnn.mp4" data-desc="Objectron (unseen) · WildTrack3D (mean 3D IoU 0.67) vs Cube R-CNN (0.04) — Cube R-CNN loses the camera or blows up 2.5× too large in 3D">Ours vs Cube R-CNN</button>
-      <button class="tab-btn" data-src="assets/failures/fail_cutr.mp4" data-desc="EmbodiedScan (indoor) · WildTrack3D (mean 3D IoU 0.56) vs CuTR (0.11) — CuTR drifts and shrinks off the blue recycling bin in 3D">Ours vs CuTR</button>
-      <button class="tab-btn" data-src="assets/failures/fail_qd3dt.mp4" data-desc="nuScenes (night) · WildTrack3D vs QD-3DT — QD-3DT jumps meters down the dark road while WildTrack3D stays locked on the van">Ours vs QD-3DT</button>
-      <button class="tab-btn" data-src="assets/failures/fail_far3d.mp4" data-desc="Argoverse 2 (unseen) · WildTrack3D (1 camera) vs Far3D (7 cameras) — Far3D drops the car in 3D while WildTrack3D stays locked on">Ours vs Far3D</button>
+      <button class="tab-btn active" data-src="assets/failures/fail_cubercnn.mp4" data-desc="Objectron (unseen) · WildTrack3D (IoU 0.73) vs Cube R-CNN (0.00) — Cube R-CNN blows up 2.5× too large &amp; floats 1.0 m behind in 3D point cloud">Cube R-CNN · Camera</button>
+      <button class="tab-btn" data-src="assets/failures/fail_far3d_street.mp4" data-desc="Argoverse 2 (unseen) · WildTrack3D (1 cam, IoU 0.58) vs Far3D (7 cams, IoU 0.00) — Far3D jumps 19.7 m down the street in 3D">Far3D · Street Car</button>
+      <button class="tab-btn" data-src="assets/failures/fail_cutr_couch.mp4" data-desc="EmbodiedScan (indoor · 48 frames) · WildTrack3D (IoU 0.62) vs CuTR (0.10) — CuTR drifts 1.4 m outside the sofa in 3D">CuTR · Couch</button>
+      <button class="tab-btn" data-src="assets/failures/fail_cubercnn_table.mp4" data-desc="ARKitScenes (unseen) · WildTrack3D (IoU 0.63) vs Cube R-CNN (0.05) — Cube R-CNN collapses the table to 0.7× scale &amp; shifts off">Cube R-CNN · Table</button>
+      <button class="tab-btn" data-src="assets/failures/fail_cutr_ca1m.mp4" data-desc="CA-1M (indoor) · WildTrack3D (IoU 0.71) vs CuTR (0.12) — CuTR skews and shifts the box off the desk in 3D">CuTR · Desk</button>
+      <button class="tab-btn" data-src="assets/failures/fail_qd3dt_trailer.mp4" data-desc="nuScenes (driving) · WildTrack3D (IoU 0.60) vs QD-3DT (0.02) — QD-3DT jumps 2.7 m away from the truck at the intersection">QD-3DT · Trailer</button>
+      <button class="tab-btn" data-src="assets/failures/fail_far3d_car2.mp4" data-desc="Argoverse 2 (unseen) · WildTrack3D (1 cam) vs Far3D (7 cams, IoU 0.00) — Far3D jumps 6.0 m onto the wrong car behind">Far3D · Downtown</button>
+      <button class="tab-btn" data-src="assets/failures/fail_qd3dt_car.mp4" data-desc="nuScenes (driving) · WildTrack3D vs QD-3DT (IoU 0.00) — QD-3DT shifts 1.7 m ahead into the crosswalk">QD-3DT · Crosswalk</button>
+      <button class="tab-btn" data-src="assets/failures/fail_cutr.mp4" data-desc="EmbodiedScan (indoor) · WildTrack3D (IoU 0.61) vs CuTR (0.19) — CuTR shrinks and skews the blue recycling bin">CuTR · Bin</button>
+      <button class="tab-btn" data-src="assets/failures/fail_qd3dt.mp4" data-desc="nuScenes (night) · WildTrack3D vs QD-3DT (IoU 0.00) — QD-3DT jumps 11.0 m further down the night road">QD-3DT · Night</button>
     </div>
 
     <div class="video-stage">
