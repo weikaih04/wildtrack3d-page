@@ -82,17 +82,18 @@
     </div>
 
     <div class="video-tabs" data-video-group="reel">
-      <button class="tab-btn active" data-src="assets/videos/wildtrack3d_demo_reel_social.mp4" data-desc="WildTrack3D 2D+3D Demo Reel (52s · 2-up stacked, 1080p 30 fps) · RGB-only masks, metric 3D boxes &amp; elevated point clouds">Demo Reel (52s)</button>
+      <button class="tab-btn active" data-src="assets/videos/wildtrack3d_demo_video_music.mp4" data-desc="WildTrack3D Official Demo Video (63s · 1080p 30 fps · with soundtrack — click unmute for music) · In-the-wild, real robot, multi-domain, WildTrack3D-2M &amp; single-image 3D grounding">Official Demo Video (63s · Music)</button>
+      <button class="tab-btn" data-src="assets/videos/wildtrack3d_demo_reel_social.mp4" data-desc="WildTrack3D 2D+3D Demo Reel (52s · 2-up stacked, 1080p 30 fps) · RGB-only masks, metric 3D boxes &amp; elevated point clouds">2-up Reel (52s)</button>
       <button class="tab-btn" data-src="assets/videos/wildtrack3d_demo_reel_full.mp4" data-desc="WildTrack3D Full Demo Reel (97s · 20 sequential clips, 1080p 30 fps) · in-the-wild, driving, indoor, hand-object &amp; robotics">Full Reel (97s)</button>
     </div>
 
     <div class="video-stage">
       <video id="video-reel" controls autoplay loop muted playsinline>
-        <source src="assets/videos/wildtrack3d_demo_reel_social.mp4" type="video/mp4">
+        <source src="assets/videos/wildtrack3d_demo_video_music.mp4" type="video/mp4">
       </video>
     </div>
     <div class="video-meta">
-      <span id="desc-reel">WildTrack3D 2D+3D Demo Reel (52s · 2-up stacked, 1080p 30 fps) · RGB-only masks, metric 3D boxes &amp; elevated point clouds</span>
+      <span id="desc-reel">WildTrack3D Official Demo Video (63s · 1080p 30 fps · with soundtrack — click unmute for music) · In-the-wild, real robot, multi-domain, WildTrack3D-2M &amp; single-image 3D grounding</span>
       <a href="https://github.com/weikaih04/wildtrack3d-page/releases/download/v1.0/wildtrack3d_v3d_demos_23clips.zip" download style="color:var(--primary);text-decoration:underline;text-underline-offset:4px;font-weight:600;white-space:nowrap;">Download all 23 clips (.zip, 100 MB)</a>
     </div>
   </div>
@@ -147,10 +148,27 @@
   <div class="container">
       
     <div class="section-head">
-      <h2>Comparison · Specialist baselines &amp; WT3D benchmark</h2>
+      <h2>Comparison · Side-by-side 3D point clouds &amp; WT3D benchmark</h2>
       <p>
-        One unified WildTrack3D model outperforms domain-specific single-camera 3D trackers and detectors across driving, indoor scans, and object-centric scenes while cutting rotation error and orientation flips by 3&ndash;6&times;.
+        Left: clean input video. Middle: specialist baseline (red) in the 3D point cloud. Right: WildTrack3D (green) in the exact same 3D point cloud &amp; camera viewpoint. One unified model outperforms every single-camera specialist while cutting rotation error and orientation flips by 3&ndash;6&times;.
       </p>
+    </div>
+
+    <div class="video-tabs" data-video-group="compare">
+      <button class="tab-btn active" data-src="assets/failures/fail_cubercnn.mp4" data-desc="Objectron (unseen) · WildTrack3D (mean 3D IoU 0.67) vs Cube R-CNN (0.04) — Cube R-CNN loses the camera or blows up 2.5× too large in 3D">Ours vs Cube R-CNN</button>
+      <button class="tab-btn" data-src="assets/failures/fail_cutr.mp4" data-desc="EmbodiedScan (indoor) · WildTrack3D (mean 3D IoU 0.56) vs CuTR (0.11) — CuTR drifts and shrinks off the blue recycling bin in 3D">Ours vs CuTR</button>
+      <button class="tab-btn" data-src="assets/failures/fail_qd3dt.mp4" data-desc="nuScenes (night) · WildTrack3D vs QD-3DT — QD-3DT jumps meters down the dark road while WildTrack3D stays locked on the van">Ours vs QD-3DT</button>
+      <button class="tab-btn" data-src="assets/failures/fail_far3d.mp4" data-desc="Argoverse 2 (unseen) · WildTrack3D (1 camera) vs Far3D (7 cameras) — Far3D drops the car in 3D while WildTrack3D stays locked on">Ours vs Far3D</button>
+    </div>
+
+    <div class="video-stage">
+      <video id="video-compare" controls autoplay loop muted playsinline>
+        <source src="assets/failures/fail_cubercnn.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="video-meta" style="margin-bottom: 32px;">
+      <span id="desc-compare">Objectron (unseen) · WildTrack3D (mean 3D IoU 0.67) vs Cube R-CNN (0.04) — Cube R-CNN loses the camera or blows up 2.5× too large in 3D</span>
+      <code>Input Video | Baseline (Red) | WildTrack3D (Green)</code>
     </div>
 
     <div class="table-scroll">
