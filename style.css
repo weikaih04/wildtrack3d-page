@@ -1,5 +1,9 @@
 /* WildTrack3D Flagship Project Website — built on personal-design-system/tokens.css */
 
+img { max-width: 100%; height: auto; }
+.fig-frame { max-width: 100%; overflow: hidden; }
+.fig-frame img, .fig-frame video { width: 100%; max-width: 100%; height: auto; display: block; }
+
 .site-nav {
   border-bottom: 1px solid var(--line);
   padding: 16px 0;

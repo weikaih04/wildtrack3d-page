@@ -142,27 +142,10 @@
   <div class="container">
       
     <div class="section-head">
-      <h2>Comparison · Where specialist models fail &amp; WildTrack3D succeeds</h2>
+      <h2>Comparison · Specialist baselines &amp; WT3D benchmark</h2>
       <p>
-        Single-domain 3D trackers and detectors suffer from depth jumps, scale collapse, and identity switches under night lighting, unseen cameras, and close-range objects. One unified WildTrack3D model stays locked onto metric 3D geometry across every domain.
+        One unified WildTrack3D model outperforms domain-specific single-camera 3D trackers and detectors across driving, indoor scans, and object-centric scenes while cutting rotation error and orientation flips by 3&ndash;6&times;.
       </p>
-    </div>
-
-    <div class="video-tabs" data-video-group="compare">
-      <button class="tab-btn active" data-src="assets/failures/fail_cubercnn.mp4" data-desc="Objectron (unseen) · WildTrack3D (mean 3D IoU 0.67) vs Cube R-CNN (0.04) — Cube R-CNN blows up 2.5× too large &amp; floats 1 m behind in 3D point cloud">Ours vs Cube R-CNN</button>
-      <button class="tab-btn" data-src="assets/failures/fail_cutr.mp4" data-desc="EmbodiedScan (indoor) · WildTrack3D (mean 3D IoU 0.56) vs CuTR (0.11) — CuTR shrinks the bin to half its metric size">Ours vs CuTR</button>
-      <button class="tab-btn" data-src="assets/failures/fail_qd3dt.mp4" data-desc="nuScenes (driving) · WildTrack3D vs QD-3DT — QD-3DT jumps in depth while WildTrack3D stays locked on the car">Ours vs QD-3DT</button>
-      <button class="tab-btn" data-src="assets/failures/fail_far3d.mp4" data-desc="Argoverse 2 (unseen) · WildTrack3D (1 camera) vs Far3D (7 cameras) — Far3D places the car 6 m too far or drops it">Ours vs Far3D</button>
-    </div>
-
-    <div class="video-stage">
-      <video id="video-compare" controls autoplay loop muted playsinline>
-        <source src="assets/failures/fail_cubercnn.mp4" type="video/mp4">
-      </video>
-    </div>
-    <div class="video-meta" style="margin-bottom: 32px;">
-      <span id="desc-compare">Objectron (unseen) · WildTrack3D (mean 3D IoU 0.67) vs Cube R-CNN (0.04) — Cube R-CNN blows up 2.5× too large &amp; floats 1 m behind in 3D point cloud</span>
-      <span>2D Video | 3D Point Cloud · Green: Ours · Red: Baseline · Purple: GT</span>
     </div>
 
     <div class="table-scroll">
