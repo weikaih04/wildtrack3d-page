@@ -86,19 +86,13 @@
       </p>
     </div>
 
-    <div class="video-tabs" data-video-group="reel">
-      <button class="tab-btn active" data-src="assets/videos/wildtrack3d_demo_video_music.mp4" data-desc="WildTrack3D Official Demo Video (63s · 1080p 30 fps · with soundtrack — click unmute for music) · In-the-wild, real robot, multi-domain, WildTrack3D-2M &amp; single-image 3D grounding">Official Demo Video (63s · Music)</button>
-      <button class="tab-btn" data-src="assets/videos/wildtrack3d_demo_reel_social.mp4" data-desc="WildTrack3D 2D+3D Demo Reel (52s · 2-up stacked, 1080p 30 fps) · RGB-only masks, metric 3D boxes &amp; elevated point clouds">2-up Reel (52s)</button>
-      <button class="tab-btn" data-src="assets/videos/wildtrack3d_demo_reel_full.mp4" data-desc="WildTrack3D Full Demo Reel (97s · 20 sequential clips, 1080p 30 fps) · in-the-wild, driving, indoor, hand-object &amp; robotics">Full Reel (97s)</button>
-    </div>
-
     <div class="video-stage">
       <video id="video-reel" controls autoplay loop muted playsinline>
         <source src="assets/videos/wildtrack3d_demo_video_music.mp4" type="video/mp4">
       </video>
     </div>
     <div class="video-meta">
-      <span id="desc-reel">WildTrack3D Official Demo Video (63s · 1080p 30 fps · with soundtrack — click unmute for music) · In-the-wild, real robot, multi-domain, WildTrack3D-2M &amp; single-image 3D grounding</span>
+      <span id="desc-reel">WildTrack3D Official Demo Video (56s · 1080p 30 fps · unmute for music) — in-the-wild 3D tracking, baseline comparisons, real-world robotics &amp; single-image 3D grounding</span>
       <a href="https://github.com/weikaih04/wildtrack3d-page/releases/download/v1.0/wildtrack3d_v3d_demos_23clips.zip" download style="color:var(--primary);text-decoration:underline;text-underline-offset:4px;font-weight:600;white-space:nowrap;">Download all 23 clips (.zip, 100 MB)</a>
     </div>
   </div>
@@ -271,12 +265,8 @@
       <div class="chart-col">
         <h3>WT3D Tracking · RGB-D (3D AUC)</h3>
         <div class="bar-row">
-          <div class="bar-label ours"><span>WildTrack3D (released)</span><span class="b-val">43.5</span></div>
-          <div class="bar-track"><div class="bar-fill accent" style="width: 87%;"></div></div>
-        </div>
-        <div class="bar-row">
-          <div class="bar-label"><span>WildTrack3D (paper)</span><span class="b-val">41.6</span></div>
-          <div class="bar-track"><div class="bar-fill teal" style="width: 83.2%;"></div></div>
+          <div class="bar-label ours"><span>WildTrack3D (ours)</span><span class="b-val">41.6</span></div>
+          <div class="bar-track"><div class="bar-fill accent" style="width: 83.2%;"></div></div>
         </div>
         <div class="bar-row">
           <div class="bar-label"><span>SAM 3.1 + depth lift</span><span class="b-val">28.0</span></div>
@@ -286,25 +276,29 @@
           <div class="bar-label"><span>SAM 3.1 + WildDet3D</span><span class="b-val">19.9</span></div>
           <div class="bar-track"><div class="bar-fill" style="width: 39.8%;"></div></div>
         </div>
+        <div class="bar-row">
+          <div class="bar-label"><span>SAM 3.1 + OVMono3D</span><span class="b-val">12.9</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width: 25.8%;"></div></div>
+        </div>
       </div>
 
       <div class="chart-col">
         <h3>WT3D Tracking · RGB Only (3D AUC)</h3>
         <div class="bar-row">
-          <div class="bar-label ours"><span>WildTrack3D (released)</span><span class="b-val">30.7</span></div>
-          <div class="bar-track"><div class="bar-fill teal" style="width: 61.4%;"></div></div>
-        </div>
-        <div class="bar-row">
-          <div class="bar-label"><span>WildTrack3D (paper)</span><span class="b-val">27.5</span></div>
-          <div class="bar-track"><div class="bar-fill base" style="width: 55%;"></div></div>
+          <div class="bar-label ours"><span>WildTrack3D (ours)</span><span class="b-val">27.5</span></div>
+          <div class="bar-track"><div class="bar-fill teal" style="width: 55%;"></div></div>
         </div>
         <div class="bar-row">
           <div class="bar-label"><span>SAM 3.1 + WildDet3D</span><span class="b-val">16.2</span></div>
-          <div class="bar-track"><div class="bar-fill" style="width: 32.4%;"></div></div>
+          <div class="bar-track"><div class="bar-fill base" style="width: 32.4%;"></div></div>
         </div>
         <div class="bar-row">
           <div class="bar-label"><span>SAM 3.1 + MoGe-2 lift</span><span class="b-val">13.1</span></div>
           <div class="bar-track"><div class="bar-fill" style="width: 26.2%;"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label"><span>SAM 3.1 + OVMono3D</span><span class="b-val">12.9</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width: 25.8%;"></div></div>
         </div>
       </div>
     </div>
@@ -329,10 +323,24 @@
           <tbody>
             <tr>
               <td>RGB</td>
-              <td>SAM 3.1 + WildDet3D (per frame)</td>
-              <td class="num">10.9</td>
-              <td class="num">25.5</td>
-              <td class="num">16.2</td>
+              <td>SAM 3.1 + 3D-MOOD</td>
+              <td class="num">4.7</td>
+              <td class="num">18.1</td>
+              <td class="num">9.6</td>
+            </tr>
+            <tr>
+              <td>RGB</td>
+              <td>SAM 3.1 + DetAny3D</td>
+              <td class="num">5.5</td>
+              <td class="num">22.8</td>
+              <td class="num">11.8</td>
+            </tr>
+            <tr>
+              <td>RGB</td>
+              <td>SAM 3.1 + OVMono3D (MoGe-2)</td>
+              <td class="num">6.5</td>
+              <td class="num">24.3</td>
+              <td class="num">12.9</td>
             </tr>
             <tr>
               <td>RGB</td>
@@ -343,19 +351,26 @@
             </tr>
             <tr>
               <td>RGB</td>
-              <td>WildTrack3D (paper model)</td>
-              <td class="num">25.4</td>
-              <td class="num">31.3</td>
-              <td class="num">27.5</td>
+              <td>SAM 3.1 + WildDet3D (per frame)</td>
+              <td class="num">10.9</td>
+              <td class="num">25.5</td>
+              <td class="num">16.2</td>
             </tr>
             <tr class="ours">
               <td>RGB</td>
-              <td>WildTrack3D (released)</td>
-              <td class="num teal">28.6</td>
-              <td class="num teal">34.3</td>
-              <td class="num best">30.7</td>
+              <td>WildTrack3D (ours)</td>
+              <td class="num teal">25.4</td>
+              <td class="num teal">31.3</td>
+              <td class="num best">27.5</td>
             </tr>
             <tr class="sep">
+              <td>RGB-D</td>
+              <td>SAM 3.1 + OVMono3D</td>
+              <td class="num">6.0</td>
+              <td class="num">25.0</td>
+              <td class="num">12.9</td>
+            </tr>
+            <tr>
               <td>RGB-D</td>
               <td>SAM 3.1 + WildDet3D (per frame)</td>
               <td class="num">15.2</td>
@@ -369,25 +384,18 @@
               <td class="num">30.5</td>
               <td class="num">28.0</td>
             </tr>
-            <tr>
-              <td>RGB-D</td>
-              <td>WildTrack3D (paper model)</td>
-              <td class="num">37.4</td>
-              <td class="num">49.0</td>
-              <td class="num">41.6</td>
-            </tr>
             <tr class="ours">
               <td>RGB-D</td>
-              <td>WildTrack3D (released)</td>
-              <td class="num teal">39.1</td>
-              <td class="num teal">51.1</td>
-              <td class="num best">43.5</td>
+              <td>WildTrack3D (ours)</td>
+              <td class="num teal">37.4</td>
+              <td class="num teal">49.0</td>
+              <td class="num best">41.6</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p class="table-note">
-        Metric: 3D AUC (IoU 0.05–0.50 averaged per track then per dataset) over 7,625 benchmark videos. Seen (7): HOI4D, CA-1M, EmbodiedScan, ADT, SAIL-VOS 3D, nuScenes, Waymo. Unseen (4): Objectron, ARKitScenes, Argoverse 2, DynOPETs. SA-V has pseudo-GT and is excluded from means (28.6 RGB / 62.3 RGB-D).
+        Metric: 3D AUC (IoU 0.05–0.50 averaged per track then per dataset) over 7,625 benchmark videos. Seen (7): HOI4D, CA-1M, EmbodiedScan, ADT, SAIL-VOS 3D, nuScenes, Waymo. Unseen (4): Objectron, ARKitScenes, Argoverse 2, DynOPETs. SA-V has pseudo-GT and is excluded from means (19.4 RGB / 48.4 RGB-D).
       </p>
     </div>
 
@@ -413,31 +421,31 @@
           <tbody>
             <tr class="ours">
               <td>RGB</td>
-              <td class="num">74.6</td>
-              <td class="num">13.8</td>
-              <td class="num">25.2</td>
-              <td class="num">12.0</td>
-              <td class="num">18.2</td>
-              <td class="num">32.0</td>
-              <td class="num">24.2</td>
-              <td class="num">63.5</td>
-              <td class="num">35.8</td>
-              <td class="num">9.6</td>
-              <td class="num">28.4</td>
+              <td class="num">62.5</td>
+              <td class="num">12.8</td>
+              <td class="num">22.7</td>
+              <td class="num">10.2</td>
+              <td class="num">16.4</td>
+              <td class="num">30.1</td>
+              <td class="num">22.9</td>
+              <td class="num">61.3</td>
+              <td class="num">31.8</td>
+              <td class="num">8.8</td>
+              <td class="num">23.4</td>
             </tr>
             <tr class="ours">
               <td>RGB-D</td>
-              <td class="num teal">89.2</td>
-              <td class="num teal">25.2</td>
-              <td class="num teal">38.2</td>
-              <td class="num teal">18.5</td>
-              <td class="num teal">33.9</td>
-              <td class="num teal">39.8</td>
-              <td class="num teal">28.7</td>
-              <td class="num">63.5</td>
-              <td class="num teal">41.1</td>
-              <td class="num teal">12.8</td>
-              <td class="num best">87.0</td>
+              <td class="num teal">85.9</td>
+              <td class="num teal">24.1</td>
+              <td class="num teal">35.2</td>
+              <td class="num teal">17.0</td>
+              <td class="num teal">33.2</td>
+              <td class="num teal">39.1</td>
+              <td class="num teal">27.4</td>
+              <td class="num">61.3</td>
+              <td class="num teal">37.0</td>
+              <td class="num teal">12.0</td>
+              <td class="num best">85.7</td>
             </tr>
           </tbody>
         </table>
